@@ -19,8 +19,8 @@ Real work from every Forage job simulation I have completed — deliverables, co
 | 11 | Mastercard | Cybersecurity | 27 Nov 2026 | [11-mastercard-cybersecurity](11-mastercard-cybersecurity/) | [mastercard-certificate.pdf](certificates/mastercard-certificate.pdf) |
 | 12 | BCG | GenAI | 27 Nov 2026 | [12-bcg-genai](12-bcg-genai/) | [bcg-certificate.pdf](certificates/bcg-certificate.pdf) |
 | 13 | Y Combinator | Working as a Software Engineer at a Start Up | 27 Nov 2026 | [13-y-combinator-startup-swe](13-y-combinator-startup-swe/) | [yc-certificate.pdf](certificates/yc-certificate.pdf) |
-| 14 | BCG | Data Science | **In progress** | [14-bcg-data-science](14-bcg-data-science/) | — |
-| 15 | Deloitte Australia | Data Analytics | **In progress** | [15-deloitte-data-analytics](15-deloitte-data-analytics/) | — |
+| 14 | BCG | Data Science | 27 Nov 2026 | [14-bcg-data-science](14-bcg-data-science/) | [bcg-ds-certificate.pdf](certificates/bcg-ds-certificate.pdf) |
+| 15 | Deloitte Australia | Data Analytics | 27 Nov 2026 | [15-deloitte-data-analytics](15-deloitte-data-analytics/) | [deloitte-da-certificate.pdf](certificates/deloitte-da-certificate.pdf) |
 
 The [00-overview](00-overview/) folder holds the summary of the first four simulations.
 

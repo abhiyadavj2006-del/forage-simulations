@@ -1,0 +1,13 @@
+Draft questions for the CEO and CMO, based on an initial review of the online retail transaction data (December 2010 – December 2011).
+
+Questions for the CEO:
+1. Which country contributes the most to total revenue, and how concentrated is revenue across the 38 countries the store serves?
+2. How does monthly revenue vary across the year, and what explains the sharp rise in revenue from September to November compared with the weaker months of February and April?
+3. Which products generate the most revenue, and how much of total revenue comes from the top-selling products?
+4. Which customers contribute the most revenue, and how much of total revenue depends on the top 100 customers?
+
+Questions for the CMO:
+1. What share of total revenue comes from repeat customers, and how often does the average customer place an order?
+2. What proportion of customers order only once, and what could encourage them to order again?
+3. What share of revenue comes from transactions with no customer ID recorded, and how can the store identify more of these buyers?
+4. How does average order value and repeat ordering vary by country, and which markets outside the United Kingdom offer the strongest opportunity for growth?

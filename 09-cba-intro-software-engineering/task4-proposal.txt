@@ -1,0 +1,13 @@
+Proposal: Securely Hosting the Tips for Financial Cybersecurity Website
+
+This proposal sets out how to host the Tips for Financial Cybersecurity website safely, so visitors can trust the advice it gives and their data stays protected.
+
+I recommend a reputable managed hosting provider. Managed hosting means the provider looks after the server, security patches and monitoring, which suits a small site without a dedicated IT team. I would start with a shared hosting plan, which is affordable and simple, but choose a provider and plan that allow an easy upgrade to a larger plan as traffic grows.
+
+Security is the priority for a site about financial safety. The site must have an SSL certificate so all traffic is encrypted and browsers show the padlock visitors expect. Regular automated backups should run daily, with copies stored away from the main server, so the site can be restored quickly after a failure or an attack. A web application firewall should block common attacks, and malware scanning should run on a schedule so infections are found early. Software and plugins must be updated promptly, because out-of-date software is one of the easiest ways in for attackers.
+
+Access control matters too. The admin account needs a strong, unique password and multi-factor authentication, and only the people who genuinely need access should have it. Finally, the site needs clear privacy and terms pages and a cookie policy, so visitors know what data is collected and why.
+
+Challenges: cost is the first challenge, since managed hosting, SSL, backups and scanning all add up, so the budget must cover them from the start rather than treating security as an optional extra. Complexity is the second challenge: even with a managed provider, someone must still check updates, backups and alerts regularly. The third challenge is keeping up with new threats, because attacks change constantly, so the site needs ongoing attention rather than a one-time setup.
+
+With these measures in place, the website can be hosted securely, stay reliable as it grows, and practise the same good habits it teaches its visitors.

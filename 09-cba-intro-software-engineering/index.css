@@ -1,0 +1,43 @@
+/* Commonwealth Bank style guide
+   Primary colours: Primary yellow #FFCC00, Beacon yellow #FFFF00
+   Neutral colours: Gray #BEBEB9, Light gray #EBEBEB, Black #1E1E1E, White #FFFFFF
+   Single sans-serif font: Gill Sans / Lucida Sans
+   Text is black unless on a black background (then white).
+   Title 70pt, subheading 38pt, body text 18pt. */
+
+body {
+  background-color: #EBEBEB;
+  color: #1E1E1E;
+  font-family: "Gill Sans", "Lucida Sans", sans-serif;
+  font-size: 18pt;
+  margin: 0;
+  padding: 0 40px 40px 40px;
+}
+
+h1 {
+  text-align: center;
+  color: #1E1E1E;
+  font-size: 70pt;
+  font-family: "Gill Sans", "Lucida Sans", sans-serif;
+  background-color: #FFCC00;
+  margin: 0 -40px 30px -40px;
+  padding: 30px 20px;
+}
+
+h2 {
+  color: #1E1E1E;
+  font-size: 38pt;
+  font-family: "Gill Sans", "Lucida Sans", sans-serif;
+  background-color: #FFFF00;
+  border-left: 10px solid #BEBEB9;
+  padding: 10px 16px;
+}
+
+p {
+  color: #1E1E1E;
+  font-size: 18pt;
+  font-family: "Gill Sans", "Lucida Sans", sans-serif;
+  background-color: #FFFFFF;
+  padding: 16px 20px;
+  line-height: 1.5;
+}

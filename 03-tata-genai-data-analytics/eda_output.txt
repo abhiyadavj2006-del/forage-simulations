@@ -1,0 +1,340 @@
+/usr/lib/python3/dist-packages/numpy/lib/function_base.py:2897: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/usr/lib/python3/dist-packages/numpy/lib/function_base.py:2898: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+SHAPE: 500 rows x 19 columns
+
+COLUMNS + DTYPES:
+Customer_ID              object
+Age                       int64
+Income                  float64
+Credit_Score            float64
+Credit_Utilization      float64
+Missed_Payments           int64
+Delinquent_Account        int64
+Loan_Balance            float64
+Debt_to_Income_Ratio    float64
+Employment_Status        object
+Account_Tenure            int64
+Credit_Card_Type         object
+Location                 object
+Month_1                  object
+Month_2                  object
+Month_3                  object
+Month_4                  object
+Month_5                  object
+Month_6                  object
+
+--- MISSING VALUES ---
+              missing  pct
+Income             39  7.8
+Credit_Score        2  0.4
+Loan_Balance       29  5.8
+Total cells missing: 70 of 9500 (0.74%)
+Rows with at least one missing value: 64
+
+--- DUPLICATES ---
+Exact duplicate rows: 0
+Duplicate Customer_ID values: 0
+
+--- TARGET: Delinquent_Account ---
+Delinquent_Account
+0    420
+1     80
+Delinquent_Account
+0    84.0
+1    16.0  (%)
+
+--- DESCRIPTIVE STATS (numeric) ---
+          Age     Income  Credit_Score  Credit_Utilization  Missed_Payments  Loan_Balance  Debt_to_Income_Ratio  Account_Tenure
+count  500.00     461.00        498.00              500.00           500.00        471.00                500.00          500.00
+mean    46.27  108379.89        577.72                0.49             2.97      48654.43                  0.30            9.74
+std     16.19   53662.72        168.88                0.20             1.95      29395.54                  0.09            5.92
+min     18.00   15404.00        301.00                0.05             0.00        612.00                  0.10            0.00
+25%     33.00   62295.00        418.25                0.36             1.00      23716.50                  0.23            5.00
+50%     46.50  107658.00        586.00                0.49             3.00      45776.00                  0.30           10.00
+75%     59.25  155734.00        727.25                0.63             5.00      75546.50                  0.36           15.00
+max     74.00  199943.00        847.00                1.03             6.00      99620.00                  0.55           19.00
+
+--- PAYMENT HISTORY Month_1..Month_6 (0=On-time, 1=Late, 2=Missed) ---
+Month_1: Late=159 (31.8%), Missed=164 (32.8%), On-time=177 (35.4%)
+Month_2: Late=173 (34.6%), Missed=167 (33.4%), On-time=160 (32.0%)
+Month_3: Late=169 (33.8%), Missed=162 (32.4%), On-time=169 (33.8%)
+Month_4: Late=181 (36.2%), Missed=160 (32.0%), On-time=159 (31.8%)
+Month_5: Late=151 (30.2%), Missed=187 (37.4%), On-time=162 (32.4%)
+Month_6: Late=172 (34.4%), Missed=168 (33.6%), On-time=160 (32.0%)
+
+--- CATEGORICAL DISTRIBUTIONS ---
+
+Employment_Status:
+Employment_Status
+Unemployed       93
+retired          87
+Employed         82
+EMP              81
+Self-employed    80
+employed         77
+
+Credit_Card_Type:
+Credit_Card_Type
+Gold        118
+Student     112
+Business    108
+Standard     86
+Platinum     76
+
+Location:
+Location
+Los Angeles    107
+Phoenix        103
+Chicago        103
+Houston         95
+New York        92
+
+--- RANGE / ANOMALY CHECKS ---
+  Credit_Score < 300: 0
+  Credit_Score > 850: 0
+  Credit_Utilization < 0: 0
+  Credit_Utilization > 100: 0
+  Debt_to_Income_Ratio < 0: 0
+  Debt_to_Income_Ratio > 100: 0
+  Age < 18: 0
+  Age > 100: 0
+  Income <= 0: 0
+  Missed_Payments < 0: 0
+  Missed_Payments > 12: 0
+
+--- CORRELATION WITH DELINQUENCY (Pearson, numeric cols) ---
+Income                  0.045
+Account_Tenure         -0.040
+Credit_Score            0.035
+Debt_to_Income_Ratio    0.034
+Credit_Utilization      0.034
+Missed_Payments        -0.026
+Age                     0.023
+Loan_Balance           -0.004
+
+--- MONTH COLUMNS vs DELINQUENCY (Pearson) ---
+Series([], )
+
+--- DELINQUENCY RATE BY GROUP ---
+
+Missed_Payments -> delinquency rate % (n):
+                 mean  count
+Missed_Payments             
+0                18.2     77
+1                18.5     54
+2                16.5     79
+3                11.5     78
+4                14.5     83
+5                22.1     68
+6                11.5     61
+
+Credit_Score -> delinquency rate % (n):
+                   mean  count
+Credit_Score                  
+<580 Poor          14.4    243
+580-669 Fair       16.7     78
+670-739 Good       17.5     63
+740-799 Very Good  13.0     54
+800-850 Excellent  23.3     60
+
+Credit_Utilization -> delinquency rate % (n):
+                    mean  count
+Credit_Utilization             
+0-30%               16.0    500
+
+Debt_to_Income_Ratio -> delinquency rate % (n):
+                      mean  count
+Debt_to_Income_Ratio             
+0-20%                 16.0    500
+
+Employment_Status -> delinquency rate % (n):
+                   mean  count
+Employment_Status             
+EMP                14.8     81
+Employed           18.3     82
+Self-employed      16.2     80
+Unemployed         19.4     93
+employed           15.6     77
+retired            11.5     87
+
+Credit_Card_Type -> delinquency rate % (n):
+                  mean  count
+Credit_Card_Type             
+Business          21.3    108
+Gold              14.4    118
+Platinum          11.8     76
+Standard          12.8     86
+Student           17.9    112
+
+Month_6 -> delinquency rate % (n):
+         mean  count
+Month_6             
+Late     13.4    172
+Missed   16.7    168
+On-time  18.1    160
+
+Month_1 -> delinquency rate % (n):
+         mean  count
+Month_1             
+Late     11.3    159
+Missed   16.5    164
+On-time  19.8    177
+
+Income -> delinquency rate % (n):
+          mean  count
+Income               
+<=30k     11.1     27
+30-60k    14.3     84
+60-100k   13.7    102
+100-200k  18.5    248
+
+Account_Tenure -> delinquency rate % (n):
+                mean  count
+Account_Tenure             
+0-2y            20.8     77
+3-5y            12.9     70
+6-10y           19.7    117
+>10y            13.6    236
+
+--- CONSISTENCY CHECKS ---
+Mean missed-months (Month_1..6 == 2) per customer: 0.00
+Corr(Missed_Payments, count of Month==2): nan
+Customers with Missed_Payments=0 but >=1 missed month: 0
+Customers with Missed_Payments>0 but 0 missed months: 423
+Customers Delinquent=1 but Missed_Payments=0 and 0 missed months: 14
+Customers Delinquent=0 but >=3 missed months: 0
+
+--- INCOME vs MISSINGNESS ---
+Income missing: 39 (7.80%)
+Delinquency rate, Income missing: 12.8% (n=39)
+Delinquency rate, Income present: 16.3% (n=461)
+--- MONTH CODES vs DELINQUENCY (Pearson) ---
+Month_1_n   -0.039
+Month_2_n   -0.021
+Month_3_n    0.014
+Month_4_n    0.060
+Month_5_n   -0.033
+Month_6_n   -0.015
+
+Missed-month count distribution:
+n_missed_months
+0     40
+1    124
+2    177
+3    116
+4     34
+5      8
+6      1
+
+Delinquency rate by number of missed months:
+                 mean  count
+n_missed_months             
+0                20.0     40
+1                13.7    124
+2                17.5    177
+3                13.8    116
+4                17.6     34
+5                25.0      8
+6                 0.0      1
+
+Corr(Missed_Payments, n_missed_months): 0.007
+Corr(n_missed_months, Delinquent): -0.001
+Customers Missed_Payments=0 but >=1 missed month: 68
+Customers Missed_Payments>0 but 0 missed months: 31
+Delinquent=1 but Missed_Payments=0 and 0 missed months: 2
+Delinquent=0 but >=3 missed months: 135
+Delinquent=1 and 0 missed months: 8 of 80 delinquent customers
+
+--- CREDIT_UTILIZATION (0-1 scale) ---
+min 0.05  max 1.03  >1.0: 4
+                    mean  count
+Credit_Utilization             
+0-30%               12.0     83
+31-60%              16.4    268
+61-80%              18.1    116
+81-100%+            16.1     31
+
+--- DEBT_TO_INCOME_RATIO (0-1 scale) ---
+min 0.10  max 0.55  >1.0: 0
+                      mean  count
+Debt_to_Income_Ratio             
+0-20%                  9.8     82
+21-35%                17.0    276
+36-50%                18.5    135
+51%+                   0.0      7
+
+--- EMPLOYMENT_STATUS label variants ---
+Employment_Status
+Unemployed       93
+retired          87
+Employed         82
+EMP              81
+Self-employed    80
+employed         77
+
+After normalising EMP/employed -> Employed:
+Employment_Status
+Employed         240
+Unemployed        93
+retired           87
+Self-employed     80
+Traceback (most recent call last):
+  File "/home/hatch/workspace/forage-tata/eda_analysis2.py", line 46, in <module>
+    print(emp.groupby(emp)[TARGET].mean().mul(100).round(1).to_string() + "  (delinquency %)")
+          ~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/usr/lib/python3/dist-packages/pandas/core/base.py", line 244, in __getitem__
+    raise KeyError(f"Column not found: {key}")
+KeyError: 'Column not found: Delinquent_Account'
+--- EMPLOYMENT_STATUS label variants ---
+Employment_Status
+Unemployed       93
+retired          87
+Employed         82
+EMP              81
+Self-employed    80
+employed         77
+
+After normalising EMP/employed -> Employed:
+Employment_Status
+Employed         240
+Unemployed        93
+retired           87
+Self-employed     80
+Employment_Status
+Employed         16.2
+Self-employed    16.2
+Unemployed       19.4
+retired          11.5  (delinquency %)
+
+--- LOCATION vs DELINQUENCY ---
+             mean  count
+Location                
+Chicago      14.6    103
+Houston      16.8     95
+Los Angeles  19.6    107
+New York     12.0     92
+Phoenix      16.5    103
+
+--- CREDIT_SCORE bands (FICO-style) ---
+                   mean  count
+Credit_Score                  
+<580 Poor          14.4    243
+580-669 Fair       16.7     78
+670-739 Good       17.5     63
+740-799 Very Good  13.0     54
+800-850 Excellent  23.3     60
+Credit_Score mean delinquent: 591.1 vs non-delinquent: 575.1
+Missed_Payments mean delinquent: 2.85 vs non-delinquent: 2.99
+Income mean delinquent: 113902 vs non-delinquent: 107307
+Credit_Utilization mean delinquent: 0.507 vs non-delinquent: 0.489
+Loan_Balance mean delinquent: 48358 vs non-delinquent: 48709
+Account_Tenure mean delinquent: 9.20 vs non-delinquent: 9.84
+
+--- MISSINGNESS OVERLAP ---
+Rows missing Income only: 34
+Rows missing Loan_Balance only: 24
+Rows missing 2+ columns: 6
+Rows missing all 3: 0
+Delinquency rate, any missing: 17.2% vs complete rows: 15.8%

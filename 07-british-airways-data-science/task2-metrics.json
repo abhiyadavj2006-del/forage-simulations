@@ -1,0 +1,117 @@
+{
+  "rows_raw": 50000,
+  "rows_clean": 49281,
+  "n_features_model": 532,
+  "train_size": 39424,
+  "test_size": 9857,
+  "target_positive_rate": 0.1499766644345691,
+  "cv": {
+    "rf": {
+      "acc": 0.8502942186112069,
+      "prec": 0.5604158004158004,
+      "rec": 0.015220416704212097,
+      "f1": 0.029486257721756122,
+      "auc": 0.7893551192762994
+    }
+  },
+  "cv_lr": {
+    "acc": 0.8487976708564613,
+    "prec": 0.47571569220292914,
+    "rec": 0.07052118778007103,
+    "f1": 0.12261015446402705,
+    "auc": 0.7851686098249655
+  },
+  "test_rf": {
+    "accuracy": 0.8506645023840925,
+    "precision": 0.5833333333333334,
+    "recall": 0.014208389715832206,
+    "f1": 0.02774108322324967,
+    "roc_auc": 0.7811175273708466
+  },
+  "test_lr": {
+    "accuracy": 0.8503601501471035,
+    "precision": 0.5067873303167421,
+    "recall": 0.07577807848443843,
+    "f1": 0.1318422601530312,
+    "roc_auc": 0.7794194714184132
+  },
+  "top_importances": [
+    {
+      "feature": "purchase_lead",
+      "importance": 0.09052738903038382
+    },
+    {
+      "feature": "booking_origin_Malaysia",
+      "importance": 0.0894201655660181
+    },
+    {
+      "feature": "length_of_stay",
+      "importance": 0.08732498269622105
+    },
+    {
+      "feature": "flight_hour",
+      "importance": 0.07133848744703834
+    },
+    {
+      "feature": "booking_origin_Australia",
+      "importance": 0.06806410639502192
+    },
+    {
+      "feature": "flight_duration",
+      "importance": 0.041266315955988855
+    },
+    {
+      "feature": "num_passengers",
+      "importance": 0.02886482241242128
+    },
+    {
+      "feature": "wants_extra_baggage",
+      "importance": 0.021165731233772737
+    },
+    {
+      "feature": "route_PENTPE",
+      "importance": 0.019362926987643844
+    },
+    {
+      "feature": "wants_in_flight_meals",
+      "importance": 0.019182040716661047
+    },
+    {
+      "feature": "wants_preferred_seat",
+      "importance": 0.01889021146852749
+    },
+    {
+      "feature": "booking_origin_Indonesia",
+      "importance": 0.012783082462598428
+    },
+    {
+      "feature": "flight_day_Mon",
+      "importance": 0.011136157319800602
+    },
+    {
+      "feature": "flight_day_Wed",
+      "importance": 0.01100692976291273
+    },
+    {
+      "feature": "route_ICNPEN",
+      "importance": 0.010836446160031578
+    }
+  ],
+  "route_total_importance": 0.2824642555832312,
+  "supplementary": {
+    "note": "Follow-up run after the main analysis, same 80/20 split (seed 42).",
+    "rf_balanced_class_weight_subsample": {
+      "accuracy": 0.7542,
+      "precision": 0.3303,
+      "recall": 0.6225,
+      "f1": 0.4316,
+      "roc_auc": 0.7825
+    },
+    "rf_balanced_threshold_tuned_train_oof": {
+      "best_threshold": 0.5,
+      "oof_f1": 0.4438,
+      "note": "default 0.50 threshold was already optimal on train out-of-fold predictions"
+    },
+    "histgradientboosting": "failed to run \u2014 sparse one-hot input not accepted by HistGradientBoosting; not pursued (balanced RF already showed the performance ceiling)"
+  }
+}

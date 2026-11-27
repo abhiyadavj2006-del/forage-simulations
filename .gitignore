@@ -1,0 +1,24 @@
+# Secrets and credentials — never commit these
+.env
+*.env
+*.pem
+*.key
+credentials*
+*secret*
+id_rsa*
+
+# Dependency caches and build output
+node_modules/
+__pycache__/
+*.pyc
+target/
+bin/
+obj/
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Local tooling
+.venv/
+venv/
+.DS_Store

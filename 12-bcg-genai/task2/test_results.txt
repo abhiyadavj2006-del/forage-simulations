@@ -1,0 +1,32 @@
+BCG GenAI Financial Chatbot — predefined query test run
+============================================================
+Q: What is Microsoft's total revenue in 2025?
+A: Microsoft's total revenue in 2025 was $281,724 million.
+------------------------------------------------------------
+Q: What is Apple's total revenue in 2025?
+A: Apple's total revenue in 2025 was $416,161 million.
+------------------------------------------------------------
+Q: What is Tesla's total revenue in 2025?
+A: Tesla's total revenue in 2025 was $94,827 million.
+------------------------------------------------------------
+Q: How has Microsoft's net income changed over the last year?
+A: Microsoft's net income increased by $13,696 million (+15.5%), from $88,136 million in 2024 to $101,832 million in 2025.
+------------------------------------------------------------
+Q: How has Apple's net income changed over the last year?
+A: Apple's net income increased by $18,274 million (+19.5%), from $93,736 million in 2024 to $112,010 million in 2025.
+------------------------------------------------------------
+Q: How has Tesla's net income changed over the last year?
+A: Tesla's net income decreased by $3,298 million (-46.1%), from $7,153 million in 2024 to $3,855 million in 2025.
+------------------------------------------------------------
+Q: Which company had the highest revenue in 2025?
+A: Apple had the highest revenue in 2025 with $416,161 million, followed by Microsoft ($281,724 million), Tesla ($94,827 million).
+------------------------------------------------------------
+Q: What is Microsoft's operating cash flow in 2025?
+A: Microsoft's operating cash flow in 2025 was $136,162 million.
+------------------------------------------------------------
+Q: What is Apple's operating cash flow in 2025?
+A: Apple's operating cash flow in 2025 was $111,482 million.
+------------------------------------------------------------
+Q: What is Tesla's operating cash flow in 2025?
+A: Tesla's operating cash flow in 2025 was $14,747 million.
+------------------------------------------------------------

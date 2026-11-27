@@ -1,0 +1,82 @@
+Loaded 500 rows x 19 cols
+Delinquent: 80 (16.0%), non-delinquent: 420
+Dropped 2 rows missing Credit_Score -> 498 rows
+Employment_Status (standardised): {'Employed': 239, 'Unemployed': 93, 'Retired': 86, 'Self-employed': 80}
+n_missed_months distribution: {0: 40, 1: 123, 2: 177, 3: 115, 4: 34, 5: 8, 6: 1}
+Missing after imputation: Income=0, Loan_Balance=0
+Feature matrix: 498 rows x 24 features
+Features: ['Age', 'Income', 'Credit_Score', 'Credit_Utilization', 'Missed_Payments', 'Loan_Balance', 'Debt_to_Income_Ratio', 'Account_Tenure', 'n_missed_months', 'n_late_months', 'Employment_Status_Employed', 'Employment_Status_Retired', 'Employment_Status_Self-employed', 'Employment_Status_Unemployed', 'Credit_Card_Type_Business', 'Credit_Card_Type_Gold', 'Credit_Card_Type_Platinum', 'Credit_Card_Type_Standard', 'Credit_Card_Type_Student', 'Location_Chicago', 'Location_Houston', 'Location_Los Angeles', 'Location_New York', 'Location_Phoenix']
+
+Majority-class baseline:
+  accuracy   0.839
+  precision  0.000
+  recall     0.000
+  f1         0.000
+  auc        0.500
+  Confusion matrix (out-of-fold) [[TN, FP],[FN, TP]]:
+[[418   0]
+ [ 80   0]]
+
+Logistic regression (balanced):
+  accuracy   0.522
+  precision  0.144
+  recall     0.400
+  f1         0.212
+  auc        0.446
+  Confusion matrix (out-of-fold) [[TN, FP],[FN, TP]]:
+[[228 190]
+ [ 48  32]]
+
+Decision tree (max_depth=4, balanced):
+  accuracy   0.448
+  precision  0.158
+  recall     0.562
+  f1         0.247
+  auc        0.496
+  Confusion matrix (out-of-fold) [[TN, FP],[FN, TP]]:
+[[178 240]
+ [ 35  45]]
+
+Logistic regression coefficients (standardised features, |coef| desc):
+Credit_Card_Type_Business          0.164
+Location_New York                 -0.159
+Income                             0.148
+Debt_to_Income_Ratio               0.141
+Credit_Utilization                 0.136
+n_late_months                     -0.135
+Location_Los Angeles               0.117
+Employment_Status_Retired         -0.109
+Credit_Card_Type_Platinum         -0.100
+Credit_Card_Type_Standard         -0.096
+Employment_Status_Unemployed       0.082
+Age                                0.067
+Location_Chicago                  -0.067
+Account_Tenure                    -0.066
+Location_Houston                   0.063
+Missed_Payments                   -0.056
+Credit_Card_Type_Student           0.056
+Credit_Score                       0.052
+Credit_Card_Type_Gold             -0.044
+n_missed_months                   -0.041
+Location_Phoenix                   0.039
+Employment_Status_Self-employed    0.038
+Loan_Balance                      -0.018
+Employment_Status_Employed        -0.010
+
+Decision tree feature importances (top 10):
+Credit_Utilization           0.494
+Age                          0.300
+Loan_Balance                 0.169
+Credit_Card_Type_Business    0.038
+Credit_Score                 0.000
+Missed_Payments              0.000
+Debt_to_Income_Ratio         0.000
+Income                       0.000
+Account_Tenure               0.000
+n_missed_months              0.000
+
+Logistic regression (balanced) ROC AUC (recomputed): 0.446
+
+Decision tree (max_depth=4, balanced) ROC AUC (recomputed): 0.496
+
+Done. n = 498 | delinquency rate = 0.1606

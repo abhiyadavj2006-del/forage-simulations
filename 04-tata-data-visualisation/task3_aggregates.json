@@ -1,0 +1,405 @@
+{
+  "n0": 541909,
+  "n_clean": 531283,
+  "removed_qty": 10624,
+  "removed_price": 2,
+  "zero_price_rows": 1179,
+  "dup_rows": 5231,
+  "dup_rev": 24573.74,
+  "clean_total": 10666684.54,
+  "rev_2011": 9842938.4,
+  "peak_month": "2011-11",
+  "uk_rev": 9025222.08,
+  "uk_units": 4733817,
+  "q1": {
+    "2011-01": 691364.56,
+    "2011-02": 523631.89,
+    "2011-03": 717639.36,
+    "2011-04": 537808.62,
+    "2011-05": 770536.02,
+    "2011-06": 761739.9,
+    "2011-07": 719221.19,
+    "2011-08": 759138.38,
+    "2011-09": 1058590.17,
+    "2011-10": 1154979.3,
+    "2011-11": 1509496.33,
+    "2011-12": 638792.68
+  },
+  "q2": [
+    {
+      "country": "Netherlands",
+      "revenue": 285446.34,
+      "units": 200937
+    },
+    {
+      "country": "EIRE",
+      "revenue": 283453.96,
+      "units": 147447
+    },
+    {
+      "country": "Germany",
+      "revenue": 228867.14,
+      "units": 119263
+    },
+    {
+      "country": "France",
+      "revenue": 209715.11,
+      "units": 112104
+    },
+    {
+      "country": "Australia",
+      "revenue": 138521.31,
+      "units": 84209
+    },
+    {
+      "country": "Spain",
+      "revenue": 61577.11,
+      "units": 27951
+    },
+    {
+      "country": "Switzerland",
+      "revenue": 57089.9,
+      "units": 30630
+    },
+    {
+      "country": "Belgium",
+      "revenue": 41196.34,
+      "units": 23237
+    },
+    {
+      "country": "Sweden",
+      "revenue": 38378.33,
+      "units": 36083
+    },
+    {
+      "country": "Japan",
+      "revenue": 37416.37,
+      "units": 26016
+    }
+  ],
+  "q2_top5": [
+    "REGENCY CAKESTAND 3 TIER",
+    "RABBIT NIGHT LIGHT",
+    "ROUND SNACK BOXES SET OF4 WOODLAND",
+    "SPACEBOY LUNCH BOX",
+    "ROUND SNACK BOXES SET OF 4 FRUITS"
+  ],
+  "q2_stack": [
+    [
+      3166.35,
+      9568.48,
+      7991.4,
+      7485.6,
+      4039.2,
+      253195.31
+    ],
+    [
+      7844.25,
+      137.28,
+      23.6,
+      625.5,
+      35.4,
+      274787.93
+    ],
+    [
+      9061.95,
+      869.04,
+      3598.95,
+      1631.4,
+      1982.4,
+      211723.4
+    ],
+    [
+      2816.85,
+      7277.2,
+      1837.8,
+      1568.4,
+      963.15,
+      195251.71
+    ],
+    [
+      1978.2,
+      3375.84,
+      979.2,
+      1584.0,
+      0.0,
+      130604.07
+    ],
+    [
+      2049.0,
+      24.96,
+      165.2,
+      206.7,
+      53.1,
+      59078.15
+    ],
+    [
+      924.15,
+      24.96,
+      1300.8,
+      210.6,
+      336.3,
+      54293.09
+    ],
+    [
+      599.25,
+      345.12,
+      1181.4,
+      643.8,
+      564.9,
+      37861.87
+    ],
+    [
+      0.0,
+      196.8,
+      70.8,
+      0.0,
+      106.2,
+      38004.53
+    ],
+    [
+      0.0,
+      6100.32,
+      17.7,
+      0.0,
+      3812.1,
+      27486.25
+    ]
+  ],
+  "q2_top3": {
+    "Netherlands": [
+      [
+        "RABBIT NIGHT LIGHT",
+        9568.48
+      ],
+      [
+        "ROUND SNACK BOXES SET OF4 WOODLAND",
+        7991.4
+      ],
+      [
+        "SPACEBOY LUNCH BOX",
+        7485.6
+      ]
+    ],
+    "EIRE": [
+      [
+        "REGENCY CAKESTAND 3 TIER",
+        7844.25
+      ],
+      [
+        "CARRIAGE",
+        5240.0
+      ],
+      [
+        "3 TIER CAKE TIN RED AND CREAM",
+        4265.55
+      ]
+    ],
+    "Germany": [
+      [
+        "REGENCY CAKESTAND 3 TIER",
+        9061.95
+      ],
+      [
+        "ROUND SNACK BOXES SET OF4 WOODLAND",
+        3598.95
+      ],
+      [
+        "ROUND SNACK BOXES SET OF 4 FRUITS",
+        1982.4
+      ]
+    ],
+    "France": [
+      [
+        "RABBIT NIGHT LIGHT",
+        7277.2
+      ],
+      [
+        "REGENCY CAKESTAND 3 TIER",
+        2816.85
+      ],
+      [
+        "RED TOADSTOOL LED NIGHT LIGHT",
+        2169.75
+      ]
+    ],
+    "Australia": [
+      [
+        "RABBIT NIGHT LIGHT",
+        3375.84
+      ],
+      [
+        "SET OF 6 SPICE TINS PANTRY DESIGN",
+        2082.0
+      ],
+      [
+        "RED TOADSTOOL LED NIGHT LIGHT",
+        1987.2
+      ]
+    ],
+    "Spain": [
+      [
+        "CHILDRENS CUTLERY POLKADOT PINK",
+        2737.35
+      ],
+      [
+        "CHILDRENS CUTLERY POLKADOT BLUE",
+        2450.75
+      ],
+      [
+        "REGENCY CAKESTAND 3 TIER",
+        2049.0
+      ]
+    ],
+    "Switzerland": [
+      [
+        "ROUND SNACK BOXES SET OF4 WOODLAND",
+        1300.8
+      ],
+      [
+        "PLASTERS IN TIN WOODLAND ANIMALS",
+        977.55
+      ],
+      [
+        "REGENCY CAKESTAND 3 TIER",
+        924.15
+      ]
+    ],
+    "Belgium": [
+      [
+        "ROUND SNACK BOXES SET OF4 WOODLAND",
+        1181.4
+      ],
+      [
+        "DOLLY GIRL LUNCH BOX",
+        643.8
+      ],
+      [
+        "SPACEBOY LUNCH BOX",
+        643.8
+      ]
+    ],
+    "Sweden": [
+      [
+        "MINI PAINT SET VINTAGE",
+        1895.4
+      ],
+      [
+        "SET OF 3 CAKE TINS PANTRY DESIGN",
+        1767.15
+      ],
+      [
+        "SET 40 HEART SHAPE PETIT FOUR CASES",
+        1240.8
+      ]
+    ],
+    "Japan": [
+      [
+        "RABBIT NIGHT LIGHT",
+        6100.32
+      ],
+      [
+        "ROUND SNACK BOXES SET OF 4 FRUITS",
+        3812.1
+      ],
+      [
+        "RED SPOTTY BISCUIT TIN",
+        858.0
+      ]
+    ]
+  },
+  "q3": [
+    {
+      "customer_id": 14646,
+      "revenue": 280206.02
+    },
+    {
+      "customer_id": 18102,
+      "revenue": 259657.3
+    },
+    {
+      "customer_id": 17450,
+      "revenue": 194550.79
+    },
+    {
+      "customer_id": 16446,
+      "revenue": 168472.5
+    },
+    {
+      "customer_id": 14911,
+      "revenue": 143825.06
+    },
+    {
+      "customer_id": 12415,
+      "revenue": 124914.53
+    },
+    {
+      "customer_id": 14156,
+      "revenue": 117379.63
+    },
+    {
+      "customer_id": 17511,
+      "revenue": 91062.38
+    },
+    {
+      "customer_id": 16029,
+      "revenue": 81024.84
+    },
+    {
+      "customer_id": 12346,
+      "revenue": 77183.6
+    }
+  ],
+  "q4": [
+    {
+      "country": "Netherlands",
+      "units": 200937,
+      "revenue": 285446.34
+    },
+    {
+      "country": "EIRE",
+      "units": 147447,
+      "revenue": 283453.96
+    },
+    {
+      "country": "Germany",
+      "units": 119263,
+      "revenue": 228867.14
+    },
+    {
+      "country": "France",
+      "units": 112104,
+      "revenue": 209715.11
+    },
+    {
+      "country": "Australia",
+      "units": 84209,
+      "revenue": 138521.31
+    },
+    {
+      "country": "Sweden",
+      "units": 36083,
+      "revenue": 38378.33
+    },
+    {
+      "country": "Switzerland",
+      "units": 30630,
+      "revenue": 57089.9
+    },
+    {
+      "country": "Spain",
+      "units": 27951,
+      "revenue": 61577.11
+    },
+    {
+      "country": "Japan",
+      "units": 26016,
+      "revenue": 37416.37
+    },
+    {
+      "country": "Belgium",
+      "units": 23237,
+      "revenue": 41196.34
+    }
+  ]
+}

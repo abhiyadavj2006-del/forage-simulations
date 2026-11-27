@@ -1,0 +1,65 @@
+digraph DataProcessorUML {
+    rankdir=TB;
+    splines=ortho;
+    fontname="Helvetica";
+    fontsize=11;
+    node [fontname="Helvetica", fontsize=10, shape=record];
+    edge [fontname="Helvetica", fontsize=9];
+    label="Walmart Data Processor \u2014 UML Class Diagram\nTask 2: Software Architecture (Forage)";
+    labelloc=t;
+
+    // Assumed existing types
+    Datapoint [label="{Datapoint| - rawData : String\l - processedData : String\l| + getRawData() : String\l + getProcessedData() : String\l + setProcessedData(data : String)\l}"];
+    ModeIdentifier [label="{<<enumeration>>\nModeIdentifier| DUMP\l PASSTHROUGH\l VALIDATE\l}"];
+    DatabaseIdentifier [label="{<<enumeration>>\nDatabaseIdentifier| POSTGRES\l REDIS\l ELASTIC\l}"];
+
+    // The processor
+    DataProcessor [label="{DataProcessor| - currentMode : ProcessingMode\l - currentDatabase : DatabaseConnection\l - modeFactory : ModeFactory\l - databaseFactory : DatabaseFactory\l| + configure(mode : ModeIdentifier, database : DatabaseIdentifier)\l + process(data : Datapoint)\l}"];
+
+    // Processing modes (Strategy)
+    ProcessingMode [label="{<<interface>>\nProcessingMode| | + process(data : Datapoint, database : DatabaseConnection)\l}"];
+    DumpMode [label="{DumpMode| | + process(data : Datapoint, database : DatabaseConnection)\l}"];
+    PassthroughMode [label="{PassthroughMode| | + process(data : Datapoint, database : DatabaseConnection)\l}"];
+    ValidateMode [label="{ValidateMode| | + process(data : Datapoint, database : DatabaseConnection)\l}"];
+
+    // Database connections (Strategy)
+    DatabaseConnection [label="{<<interface>>\nDatabaseConnection| | + connect()\l + insert(data : Datapoint)\l + validate(data : Datapoint) : boolean\l}"];
+    PostgresConnection [label="{PostgresConnection| - connectionString : String\l| + connect()\l + insert(data : Datapoint)\l + validate(data : Datapoint) : boolean\l}"];
+    RedisConnection [label="{RedisConnection| - host : String\l - port : int\l| + connect()\l + insert(data : Datapoint)\l + validate(data : Datapoint) : boolean\l}"];
+    ElasticConnection [label="{ElasticConnection| - clusterUrl : String\l| + connect()\l + insert(data : Datapoint)\l + validate(data : Datapoint) : boolean\l}"];
+
+    // Factories (creation)
+    ModeFactory [label="{ModeFactory| | + createMode(id : ModeIdentifier) : ProcessingMode\l}"];
+    DatabaseFactory [label="{DatabaseFactory| | + createDatabase(id : DatabaseIdentifier) : DatabaseConnection\l}"];
+
+    // Design notes
+    Note [shape=note, label="Design notes\n- Strategy pattern: modes and databases\n  are interchangeable strategies.\n- Factory pattern: new modes / databases\n  are added via factories (Open-Closed).\n- Processor depends on abstractions\n  (Dependency Inversion, SOLID)."];
+
+    {rank=same; Datapoint; ModeIdentifier; DatabaseIdentifier}
+    {rank=same; DataProcessor; ModeFactory; DatabaseFactory}
+    {rank=same; ProcessingMode; DatabaseConnection}
+    {rank=same; DumpMode; PassthroughMode; ValidateMode; PostgresConnection; RedisConnection; ElasticConnection}
+
+    // Associations from the processor
+    DataProcessor -> ProcessingMode [label="currentMode  1", arrowhead=vee];
+    DataProcessor -> DatabaseConnection [label="currentDatabase  1", arrowhead=vee];
+    DataProcessor -> ModeFactory [label="modeFactory  1", arrowhead=vee];
+    DataProcessor -> DatabaseFactory [label="databaseFactory  1", arrowhead=vee];
+
+    // Realizations (modes and databases implement the interfaces)
+    DumpMode -> ProcessingMode [arrowhead=empty, style=dashed];
+    PassthroughMode -> ProcessingMode [arrowhead=empty, style=dashed];
+    ValidateMode -> ProcessingMode [arrowhead=empty, style=dashed];
+    PostgresConnection -> DatabaseConnection [arrowhead=empty, style=dashed];
+    RedisConnection -> DatabaseConnection [arrowhead=empty, style=dashed];
+    ElasticConnection -> DatabaseConnection [arrowhead=empty, style=dashed];
+
+    // Dependencies (creation and use)
+    ModeFactory -> ProcessingMode [label="creates", style=dashed, arrowhead=vee];
+    DatabaseFactory -> DatabaseConnection [label="creates", style=dashed, arrowhead=vee];
+    DataProcessor -> ModeIdentifier [label="uses", style=dashed, arrowhead=vee];
+    DataProcessor -> DatabaseIdentifier [label="uses", style=dashed, arrowhead=vee];
+    ProcessingMode -> Datapoint [label="uses", style=dashed, arrowhead=vee];
+    DatabaseConnection -> Datapoint [label="uses", style=dashed, arrowhead=vee];
+    Note -> DataProcessor [style=dashed, arrowhead=none];
+}

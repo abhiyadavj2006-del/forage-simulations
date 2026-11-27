@@ -1,0 +1,107 @@
+{
+  "total_change_rows": 486,
+  "status_change_rows": 286,
+  "cards_with_changes": 162,
+  "top20": [
+    {
+      "card_id": 187,
+      "name": "Kutch-Mueller",
+      "changes": 5
+    },
+    {
+      "card_id": 137,
+      "name": "Osinski Inc",
+      "changes": 4
+    },
+    {
+      "card_id": 143,
+      "name": "O'Kon Group",
+      "changes": 4
+    },
+    {
+      "card_id": 147,
+      "name": "Boehm, West and Oberbrunner",
+      "changes": 4
+    },
+    {
+      "card_id": 189,
+      "name": "O'Keefe Inc",
+      "changes": 4
+    },
+    {
+      "card_id": 22,
+      "name": "Waters, Lockman and Keebler",
+      "changes": 3
+    },
+    {
+      "card_id": 130,
+      "name": "Hessel Group",
+      "changes": 3
+    },
+    {
+      "card_id": 152,
+      "name": "Gerlach Inc",
+      "changes": 3
+    },
+    {
+      "card_id": 200,
+      "name": "Breitenberg, Waelchi and Murphy",
+      "changes": 3
+    },
+    {
+      "card_id": 2,
+      "name": "Jacobson, Mertz and Kiehn",
+      "changes": 2
+    },
+    {
+      "card_id": 3,
+      "name": "Carroll, Lindgren and Schoen",
+      "changes": 2
+    },
+    {
+      "card_id": 5,
+      "name": "Kunde Group",
+      "changes": 2
+    },
+    {
+      "card_id": 6,
+      "name": "Luettgen-Kling",
+      "changes": 2
+    },
+    {
+      "card_id": 7,
+      "name": "Sanford Ltd",
+      "changes": 2
+    },
+    {
+      "card_id": 9,
+      "name": "Waelchi-Haag",
+      "changes": 2
+    },
+    {
+      "card_id": 12,
+      "name": "Moore Ltd",
+      "changes": 2
+    },
+    {
+      "card_id": 13,
+      "name": "Doyle and Sons",
+      "changes": 2
+    },
+    {
+      "card_id": 14,
+      "name": "Jaskolski-Senger",
+      "changes": 2
+    },
+    {
+      "card_id": 18,
+      "name": "Schoen, Streich and Wolff",
+      "changes": 2
+    },
+    {
+      "card_id": 19,
+      "name": "Barrows-Abshire",
+      "changes": 2
+    }
+  ]
+}

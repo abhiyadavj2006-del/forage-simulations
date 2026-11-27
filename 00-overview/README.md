@@ -1,11 +1,11 @@
-# Overview — the first four simulations
+# Overview — summary of all fifteen simulations
 
-Two summary documents covering the first four Forage simulations (Walmart, HPE, TATA GenAI, Tata Data Visualisation), written when those four were complete.
+Two summary documents. The summary PDF was updated on 27 November 2026 to cover all fifteen Forage simulations (Walmart through Deloitte Data Analytics); the all-data PDF still covers only the first four and needs the same update.
 
 ## Files
 
-- `summary-of-all-simulations.pdf` — one-page-per-simulation summary of the first four.
-- `all-data-used.pdf` — the data sources used across the first four simulations.
+- `summary-of-all-simulations.pdf` — summary of all fifteen simulations (6 pages, updated 27 Nov 2026).
+- `all-data-used.pdf` — the data sources used across the first four simulations (16 Nov 2026; update pending).
 
 ## Simulations covered here
 
